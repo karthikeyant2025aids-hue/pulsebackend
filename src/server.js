@@ -5,6 +5,7 @@ import { createApp } from './app.js';
 import { connectDatabase } from './config/db.js';
 import { configureCloudinary } from './config/cloudinary.js';
 import { configureSockets } from './sockets/index.js';
+import { corsOrigin } from './config/cors.js';
 
 const port = process.env.PORT || 5000;
 if (!process.env.JWT_SECRET || process.env.JWT_SECRET.length < 32) {
@@ -14,7 +15,7 @@ if (!process.env.JWT_SECRET || process.env.JWT_SECRET.length < 32) {
 const app = createApp();
 const server = http.createServer(app);
 const io = new Server(server, {
-  cors: { origin: process.env.CLIENT_ORIGIN || 'http://localhost:5173', credentials: true }
+  cors: { origin: corsOrigin, credentials: true }
 });
 app.set('io', io);
 configureCloudinary();
