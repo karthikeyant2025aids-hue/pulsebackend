@@ -1,0 +1,83 @@
+{"endpoint":"/api/auth/register","level":"info","message":"User registered","timestamp":"2026-12-04T16:11:25.605Z","user":"6b12e62d460b3e75cab0e3d0"}
+{"endpoint":"/api/auth/register","level":"info","message":"User registered","timestamp":"2026-12-05T13:34:35.731Z","user":"6b1412ebefe3a4f05845bed2"}
+{"endpoint":"/api/auth/register","level":"info","message":"User registered","timestamp":"2026-12-05T13:35:00.230Z","user":"6b141303efe3a4f05845bed8"}
+{"level":"info","message":"Task created","task":"6b141304efe3a4f05845bede","timestamp":"2026-12-05T13:35:00.288Z","user":"6b141303efe3a4f05845bed8"}
+{"level":"info","message":"Task updated","task":"6b141304efe3a4f05845bede","timestamp":"2026-12-05T13:35:00.374Z","user":"6b141303efe3a4f05845bed8"}
+{"endpoint":"/api/tasks/6b141304efe3a4f05845bede/attachments","level":"error","message":"File content does not match its declared file type","method":"POST","stack":"Error: File content does not match its declared file type\n    at validateFileContent (file:///C:/Users/karth/OneDrive/Documents/SATSUN/backend/src/middleware/upload.js:41:19)\n    at file:///C:/Users/karth/OneDrive/Documents/SATSUN/backend/src/routes/tasks.js:213:5\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-05T13:35:00.397Z","user":"6b141303efe3a4f05845bed8"}
+{"endpoint":"/api/auth/logout","level":"info","message":"User logout","timestamp":"2026-12-05T13:35:00.425Z","user":"6b141303efe3a4f05845bed8"}
+{"endpoint":"/api/auth/register","level":"info","message":"User registered","timestamp":"2026-12-05T13:40:20.817Z","user":"6b14144456ebb493c0e7f672"}
+{"endpoint":"/api/auth/register","level":"info","message":"User registered","timestamp":"2026-12-05T13:44:43.829Z","user":"6b14154b98e5283b7490dfad"}
+{"level":"info","message":"Task created","task":"6b14154b98e5283b7490dfb2","timestamp":"2026-12-05T13:44:43.888Z","user":"6b14154b98e5283b7490dfad"}
+{"endpoint":"/api/auth/register","level":"info","message":"User registered","timestamp":"2026-12-05T13:44:59.476Z","user":"6b14155b98e5283b7490dfb9"}
+{"level":"info","message":"Task created","task":"6b14155b98e5283b7490dfbe","timestamp":"2026-12-05T13:44:59.505Z","user":"6b14155b98e5283b7490dfb9"}
+{"endpoint":"/api/tasks?status%5B%24ne%5D=Completed","level":"warn","message":"API request rejected","method":"GET","status":400,"timestamp":"2026-12-05T13:44:59.531Z","user":"6b14155b98e5283b7490dfb9"}
+{"endpoint":"/api/auth/logout","level":"info","message":"User logout","timestamp":"2026-12-05T14:54:47.062Z","user":"6b12e62d460b3e75cab0e3d0"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T00:28:55.866Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T00:28:55.872Z"}
+{"endpoint":"/api/auth/login","level":"info","message":"User login","timestamp":"2026-12-06T00:28:58.986Z","user":"6b12e62d460b3e75cab0e3d0"}
+{"level":"info","message":"Task created","task":"6b14ac838701da3f78eed3ee","timestamp":"2026-12-06T00:29:55.111Z","user":"6b12e62d460b3e75cab0e3d0"}
+{"endpoint":"/api/auth/logout","level":"info","message":"User logout","timestamp":"2026-12-06T00:46:38.646Z","user":"6b12e62d460b3e75cab0e3d0"}
+{"endpoint":"/api/auth/login","level":"warn","message":"API request rejected","method":"POST","status":401,"timestamp":"2026-12-06T00:46:49.698Z"}
+{"endpoint":"/api/auth/register","level":"info","message":"User registered","timestamp":"2026-12-06T00:47:06.613Z","user":"6b14b08a6e40dd42a6a39b05"}
+{"level":"info","message":"Task created","task":"6b14b0ba6e40dd42a6a39b21","timestamp":"2026-12-06T00:47:54.633Z","user":"6b14b08a6e40dd42a6a39b05"}
+{"level":"info","message":"Task updated","task":"6b14b0ba6e40dd42a6a39b21","timestamp":"2026-12-06T00:48:19.503Z","user":"6b14b08a6e40dd42a6a39b05"}
+{"endpoint":"/api/ai/tasks/6b14b0ba6e40dd42a6a39b21/summarize","level":"error","message":"Gemini API key is not configured","method":"POST","stack":"Error: Gemini API key is not configured\n    at gemini (file:///C:/Users/karth/OneDrive/Documents/SATSUN/backend/src/routes/ai.js:16:56)\n    at file:///C:/Users/karth/OneDrive/Documents/SATSUN/backend/src/routes/ai.js:52:27\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-06T00:48:23.147Z","user":"6b14b08a6e40dd42a6a39b05"}
+{"endpoint":"/api/ai/tasks/6b14b0ba6e40dd42a6a39b21/ask","level":"error","message":"Gemini API key is not configured","method":"POST","stack":"Error: Gemini API key is not configured\n    at gemini (file:///C:/Users/karth/OneDrive/Documents/SATSUN/backend/src/routes/ai.js:16:56)\n    at file:///C:/Users/karth/OneDrive/Documents/SATSUN/backend/src/routes/ai.js:92:26\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-12-06T00:48:28.158Z","user":"6b14b08a6e40dd42a6a39b05"}
+{"level":"info","message":"Task updated","task":"6b14b0ba6e40dd42a6a39b21","timestamp":"2026-12-06T00:50:05.987Z","user":"6b14b08a6e40dd42a6a39b05"}
+{"level":"info","message":"Task updated","task":"6b14b0ba6e40dd42a6a39b21","timestamp":"2026-12-06T00:50:19.245Z","user":"6b14b08a6e40dd42a6a39b05"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:00:18.230Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:00:18.234Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:00:31.242Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:00:31.246Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:01:00.904Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:01:00.906Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:01:07.029Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:01:07.032Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:01:07.439Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:01:07.441Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:01:07.848Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:01:07.850Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:01:08.207Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:01:08.208Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:01:08.573Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:01:08.575Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:09:42.834Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:09:42.837Z"}
+{"endpoint":"/api/auth/login","level":"info","message":"User login","timestamp":"2026-12-06T03:09:46.726Z","user":"6b14d1baf1f13a826be657d8"}
+{"level":"info","message":"Task created","task":"6b14d25ab0a65ab8c77cb94b","timestamp":"2026-12-06T03:11:22.582Z","user":"6b14d1baf1f13a826be657d8"}
+{"level":"info","message":"Task updated","task":"6b14d25ab0a65ab8c77cb94b","timestamp":"2026-12-06T03:12:02.428Z","user":"6b14d1baf1f13a826be657d8"}
+{"assignedTo":"6b14d1baf1f13a826be657da","level":"info","message":"Task assigned","task":"6b14d25ab0a65ab8c77cb94b","timestamp":"2026-12-06T03:12:02.473Z","user":"6b14d1baf1f13a826be657d8"}
+{"level":"info","message":"Task deleted","task":"6b14d25ab0a65ab8c77cb94b","timestamp":"2026-12-06T03:12:02.554Z","user":"6b14d1baf1f13a826be657d8"}
+{"endpoint":"/api/auth/logout","level":"info","message":"User logout","timestamp":"2026-12-06T03:13:04.435Z","user":"6b14d1baf1f13a826be657d8"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:18:47.988Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:18:47.991Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:19:07.685Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:19:07.687Z"}
+{"endpoint":"/api/auth/login","level":"info","message":"User login","timestamp":"2026-12-06T03:19:08.148Z","user":"6b14d1baf1f13a826be657d8"}
+{"level":"info","message":"Task created","task":"6b14d42cdea8d1d9cc1f156e","timestamp":"2026-12-06T03:19:08.473Z","user":"6b14d1baf1f13a826be657d8"}
+{"level":"info","message":"Task deleted","task":"6b14d42cdea8d1d9cc1f156e","timestamp":"2026-12-06T03:19:08.769Z","user":"6b14d1baf1f13a826be657d8"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:22:07.438Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:22:07.442Z"}
+{"endpoint":"/api/auth/login","level":"info","message":"User login","timestamp":"2026-12-06T03:22:11.856Z","user":"6b14d1baf1f13a826be657d8"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:26:24.803Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:26:24.810Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:29:52.319Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:29:52.325Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:29:59.079Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T03:29:59.086Z"}
+{"endpoint":"/api/auth/login","level":"info","message":"User login","timestamp":"2026-12-06T03:30:04.079Z","user":"6b14d6443dc33ab389ed4c05"}
+{"endpoint":"/api/auth/login","level":"info","message":"User login","timestamp":"2026-12-06T03:30:04.374Z","user":"6b14d6443dc33ab389ed4c07"}
+{"endpoint":"/api/auth/login","level":"info","message":"User login","timestamp":"2026-12-06T03:30:04.632Z","user":"6b14d6443dc33ab389ed4c09"}
+{"endpoint":"/api/auth/login","level":"info","message":"User login","timestamp":"2026-12-06T03:30:05.030Z","user":"6b14d6453dc33ab389ed4c0b"}
+{"endpoint":"/api/auth/login","level":"info","message":"User login","timestamp":"2026-12-06T03:30:05.357Z","user":"6b14d6453dc33ab389ed4c0d"}
+{"endpoint":"/api/auth/login","level":"info","message":"User login","timestamp":"2026-12-06T03:30:20.125Z","user":"6b14d6443dc33ab389ed4c05"}
+{"endpoint":"/api/auth/logout","level":"info","message":"User logout","timestamp":"2026-12-06T03:30:42.232Z","user":"6b14d6443dc33ab389ed4c05"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T14:53:52.038Z"}
+{"endpoint":"/api/auth/me","level":"warn","message":"API request rejected","method":"GET","status":401,"timestamp":"2026-12-06T14:53:52.050Z"}
+{"endpoint":"/api/auth/login","level":"info","message":"User login","timestamp":"2026-12-06T14:54:27.918Z","user":"6b14b08a6e40dd42a6a39b05"}
+{"endpoint":"/api/auth/logout","level":"info","message":"User logout","timestamp":"2026-12-06T14:55:27.519Z","user":"6b14b08a6e40dd42a6a39b05"}
+{"endpoint":"/api/auth/register","level":"info","message":"User registered","timestamp":"2026-12-06T14:56:00.449Z","user":"6b15777f6f308594386fbc7a"}
+{"endpoint":"/api/auth/logout","level":"info","message":"User logout","timestamp":"2026-12-06T15:10:11.847Z","user":"6b15777f6f308594386fbc7a"}
+{"endpoint":"/api/auth/login","level":"info","message":"User login","timestamp":"2026-12-06T15:10:17.648Z","user":"6b14b08a6e40dd42a6a39b05"}
+{"endpoint":"/api/auth/logout","level":"info","message":"User logout","timestamp":"2026-12-06T15:10:56.613Z","user":"6b14b08a6e40dd42a6a39b05"}
+{"endpoint":"/api/auth/login","level":"info","message":"User login","timestamp":"2026-12-06T15:11:01.642Z","user":"6b15777f6f308594386fbc7a"}
